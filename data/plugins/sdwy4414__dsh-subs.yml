@@ -1,0 +1,7 @@
+url: https://github.com/sdwy4414/dsh-subs
+name: sdwy4414/dsh-subs
+category: tools
+tarball: https://github.com/sdwy4414/dsh-subs/releases/download/v0.1.0/dsh-subs-0.1.0.tgz
+description:
+  en: 'Video subtitle pipeline for DeepSeek Harness: reads embedded subtitle tracks, transcribes speech, OCRs burned-in text, translates into a bilingual SRT, and muxes the result back into the video — all locally, only text reaches the model.'
+  zh: 'DeepSeek Harness 的视频字幕插件：抽取内嵌字幕、语音转写、画面硬字幕 OCR，翻成双语 SRT 再压回视频；全程本地运行，只有文字进模型。'
